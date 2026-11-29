@@ -7,7 +7,7 @@
 **Project state:** README observed; current implementation and intended scope unknown.
 **Evidence quality:** Repository-observed one-line description; maturity terminology, intended scope and implementation unknown.
 **Central dossier:** https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/ordinal-web-integration/README.md
-**Source:** Xone `main` @ `7836f7f2b7d5`
+**Source:** Xone `main` @ `74ac92bcebbd`
 
 _This managed project-information section is synchronised from Xone. Repository-specific technical instructions below remain maintained at this location._
 <!-- XONE-PROJECT-SYNC:END -->
