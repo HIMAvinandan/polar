@@ -3,6 +3,7 @@
 
 **Repository role:** Provisional polling/maturity-conditions initiative; terminology and technical purpose require clarification.
 **Project state:** README observed; current implementation and intended scope unknown.
+**Evidence quality:** Repository-observed one-line description; maturity terminology, intended scope and implementation unknown.
 **Central dossier:** https://github.com/HIMAvinandan/xone/blob/main/PROJECTS/ordinal-web-integration/README.md
 **Source:** Xone `main` @ `4d8285f738bf`
 
